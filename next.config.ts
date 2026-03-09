@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    domains: ["goldbelly.imgix.net"],
+  },
 };
 
 export default nextConfig;
